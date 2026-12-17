@@ -11,9 +11,9 @@
 
 | Hàm | Độ phức tạp thời gian (xấu nhất) | Lý do (một câu) |
 |---|---|---|
-| tim_khach_tiem | | |
-| loc_trung | | |
-| goi_het | | |
+| tim_khach_tiem | O(n) | Bởi vì phải duyệt hết một danh sách mã lịch tiêm thì mới xác định được người cần tìm hay không có trong danh sách |
+| loc_trung | O(n) | Bởi vì việc lọc trùng trong trường hợp xấu nhất là trùng mã đầu mã cuối nên phải duyệt đến cuối |
+| goi_het | O(n^2) | Bởi vì việc gọi hết là gọi hết danh sách đến khi rỗng trong khi đó tiếp tục pop n - 1 phần tử nên độ phức tạp gần như 2 vòng lặp lồng nhau vì thế là O(n^2) |
 
 ## 4.2. Hàng khách tiêm chờ tiêm
 
